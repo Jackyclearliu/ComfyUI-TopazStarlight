@@ -1,0 +1,436 @@
+{
+  "id": "5e53f204-d61f-4f6b-b77c-cd8e57168673",
+  "revision": 0,
+  "last_node_id": 29,
+  "last_link_id": 40,
+  "nodes": [
+    {
+      "id": 5,
+      "type": "MarkdownNote",
+      "pos": [
+        -846.9421664151275,
+        589.4297318892046
+      ],
+      "size": [
+        440,
+        380
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "text": ""
+      },
+      "inputs": [],
+      "outputs": [],
+      "title": "放大倍数速查",
+      "widgets_values": [
+        "## 放大倍数速查（MiniMax 实际尺寸）\n\n| 档位 | 原生 | ×2.0 → | 升1080p | 升2K | 升4K |\n|---|---|---|---|---|---|\n| 0.5MP | 960×544 | 1920×1088★ | ×2.0 | ×2.67 | ×4.0 |\n| 0.9MP | 1280×736 | 2560×1472★ | ×1.5 | ×2.0 | ×3.0 |\n| 1.5MP | 1664×928 | 3328×1856 | ×1.15 | ×1.54 | ×2.3 |\n| 2.0MP | 1920×1088 | 3840×2176★ | — | ×1.33 | ×2.0 |\n\n**常用路线**\n- 0.5MP ×2.0 → 1080p（升一档）\n- 0.9MP ×2.0 → 2K / ×3.0 → 4K\n- 2.0MP ×2.0 → 4K\n\n完整 14 档表：节点目录 放大倍率参考表.md"
+      ],
+      "widgets_values_named": {
+        "text": "## 放大倍数速查（MiniMax 实际尺寸）\n\n| 档位 | 原生 | ×2.0 → | 升1080p | 升2K | 升4K |\n|---|---|---|---|---|---|\n| 0.5MP | 960×544 | 1920×1088★ | ×2.0 | ×2.67 | ×4.0 |\n| 0.9MP | 1280×736 | 2560×1472★ | ×1.5 | ×2.0 | ×3.0 |\n| 1.5MP | 1664×928 | 3328×1856 | ×1.15 | ×1.54 | ×2.3 |\n| 2.0MP | 1920×1088 | 3840×2176★ | — | ×1.33 | ×2.0 |\n\n**常用路线**\n- 0.5MP ×2.0 → 1080p（升一档）\n- 0.9MP ×2.0 → 2K / ×3.0 → 4K\n- 2.0MP ×2.0 → 4K\n\n完整 14 档表：节点目录 放大倍率参考表.md"
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 12,
+      "type": "Fast Groups Bypasser (rgthree)",
+      "pos": [
+        90,
+        390
+      ],
+      "size": [
+        250,
+        120
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "matchColors": "",
+        "matchTitle": "",
+        "showNav": true,
+        "showAllGraphs": true,
+        "sort": "position",
+        "customSortAlphabet": "",
+        "toggleRestriction": "default"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "可选连接",
+          "name": "OPT_CONNECTION",
+          "type": "*",
+          "links": null
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "type": "TopazVideoOutput",
+      "pos": [
+        836.198397549716,
+        755.7024869051846
+      ],
+      "size": [
+        330,
+        436.375
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 4,
+      "properties": {
+        "Node name for S&R": "TopazVideoOutput"
+      },
+      "inputs": [
+        {
+          "name": "图像",
+          "type": "IMAGE",
+          "link": 33
+        },
+        {
+          "name": "音频",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        }
+      ],
+      "outputs": [],
+      "widgets_values": [
+        60,
+        "TopazStarlight",
+        true,
+        "Topaz",
+        "前缀+时间戳",
+        "GPU (h264_nvenc 快)",
+        {
+          "params": null,
+          "paused": false,
+          "muted": true,
+          "hidden": false
+        }
+      ],
+      "widgets_values_named": {
+        "帧率": 60,
+        "输出目录": "TopazStarlight",
+        "日期子文件夹": true,
+        "文件名前缀": "Topaz",
+        "命名": "前缀+时间戳",
+        "编码": "GPU (h264_nvenc 快)",
+        "videopreview": {
+          "params": null,
+          "paused": false,
+          "muted": true,
+          "hidden": false
+        }
+      }
+    },
+    {
+      "id": 24,
+      "type": "TopazStarlight",
+      "pos": [
+        470,
+        310
+      ],
+      "size": [
+        330,
+        260
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 4,
+      "properties": {
+        "Node name for S&R": "TopazStarlight"
+      },
+      "inputs": [
+        {
+          "name": "图像",
+          "type": "IMAGE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "图像",
+          "type": "IMAGE",
+          "links": [
+            32
+          ]
+        }
+      ],
+      "widgets_values": [
+        "星光 2.6",
+        24,
+        2,
+        24,
+        1,
+        14,
+        "GPU 0: NVIDIA GeForce RTX 4090"
+      ],
+      "widgets_values_named": {
+        "模型": "星光 2.6",
+        "显存上限": 24,
+        "放大倍数": 2,
+        "帧率": 24,
+        "增强强度": 1,
+        "输入质量": 14,
+        "GPU选择": "GPU 0: NVIDIA GeForce RTX 4090"
+      }
+    },
+    {
+      "id": 25,
+      "type": "TopazFrameInterpolation",
+      "pos": [
+        836.198397549716,
+        310
+      ],
+      "size": [
+        330,
+        370
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 4,
+      "properties": {
+        "Node name for S&R": "TopazFrameInterpolation"
+      },
+      "inputs": [
+        {
+          "name": "图像",
+          "type": "IMAGE",
+          "link": 32
+        }
+      ],
+      "outputs": [
+        {
+          "name": "图像",
+          "type": "IMAGE",
+          "links": [
+            33
+          ]
+        }
+      ],
+      "widgets_values": [
+        "Apollo (推荐)",
+        24,
+        60,
+        1,
+        2,
+        0.85,
+        true,
+        5,
+        false,
+        14,
+        "Auto (自动)"
+      ],
+      "widgets_values_named": {
+        "模型": "Apollo (推荐)",
+        "输入帧率": 24,
+        "输出帧率": 60,
+        "慢动作倍数": 1,
+        "并行实例": 2,
+        "显存占用": 0.85,
+        "重复帧检测": true,
+        "重复帧敏感性": 5,
+        "场景检测": false,
+        "输入质量": 14,
+        "GPU选择": "Auto (自动)"
+      }
+    },
+    {
+      "id": 4,
+      "type": "MarkdownNote",
+      "pos": [
+        -380,
+        210
+      ],
+      "size": [
+        440,
+        300
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "properties": {
+        "text": ""
+      },
+      "inputs": [],
+      "outputs": [],
+      "widgets_values": [
+        "## Topaz 星光2.6 超分工作流\n\n**三步走**\n1. **LoadVideo** 选视频：force_rate 填真实帧率；先设 frame_load_cap=10 试跑，通过后改 0\n2. **星光节点**：模型=星光2.6、显存上限=96、放大倍数=超分节点下方速查、帧率=和视频一致、增强强度=1.0（0.7柔和/1.3更锐）、输入质量=14\n3. **VideoCombine** 输出 mp4：音频已自动旁路\n\n**提示**\n- 输出：ComfyUI/output/TopazStarlight/\n- 慢是正常的（约3秒/帧），挂机跑\n- 画面有块状伪影 → 输入质量降到 8\n- 太肉 → 增强强度 1.3；太锐/过度 → 0.7"
+      ],
+      "widgets_values_named": {
+        "text": "## Topaz 星光2.6 超分工作流\n\n**三步走**\n1. **LoadVideo** 选视频：force_rate 填真实帧率；先设 frame_load_cap=10 试跑，通过后改 0\n2. **星光节点**：模型=星光2.6、显存上限=96、放大倍数=超分节点下方速查、帧率=和视频一致、增强强度=1.0（0.7柔和/1.3更锐）、输入质量=14\n3. **VideoCombine** 输出 mp4：音频已自动旁路\n\n**提示**\n- 输出：ComfyUI/output/TopazStarlight/\n- 慢是正常的（约3秒/帧），挂机跑\n- 画面有块状伪影 → 输入质量降到 8\n- 太肉 → 增强强度 1.3；太锐/过度 → 0.7"
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 28,
+      "type": "TopazMediaLoader",
+      "pos": [
+        -380,
+        589.4297318892046
+      ],
+      "size": [
+        720,
+        479
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "TopazMediaLoader",
+        "topaz_media_state": "{\"videos\":[{\"id\":\"3f952877-e87f-4b64-b2e3-04fe1c1507ee\",\"kind\":\"video\",\"name\":\"flowhmr_motion_source.mp4\",\"displayName\":\"flowhmr_motion_source.mp4\",\"sourceId\":null,\"trimStart\":0,\"trimEnd\":null},{\"id\":\"34c63f1f-019d-4b07-a582-d9ac3f11652c\",\"kind\":\"video\",\"name\":\"dancer_field_pose.mp4\",\"displayName\":\"dancer_field_pose.mp4\",\"sourceId\":null,\"trimStart\":0,\"trimEnd\":5.167}],\"audios\":[{\"id\":\"55962b0b-bb08-4025-a7ea-8f102bba7369\",\"kind\":\"audio\",\"name\":\"voice_01.wav\",\"displayName\":\"voice_01.wav\",\"sourceId\":null,\"trimStart\":0,\"trimEnd\":null},{\"id\":\"bb7717f4-401e-4a5b-901f-407d4b380fd6\",\"kind\":\"audio\",\"name\":\"dancer_field_pose.mp4\",\"displayName\":\"dancer_field_pose.mp4\",\"sourceId\":\"34c63f1f-019d-4b07-a582-d9ac3f11652c\",\"trimStart\":0,\"trimEnd\":5.167}]}"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "视频",
+          "type": "VIDEO",
+          "links": [
+            40
+          ]
+        },
+        {
+          "name": "图像",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "音频",
+          "type": "AUDIO",
+          "links": null
+        },
+        {
+          "name": "帧率",
+          "type": "INT",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "{\"videos\":[{\"id\":\"3f952877-e87f-4b64-b2e3-04fe1c1507ee\",\"kind\":\"video\",\"name\":\"flowhmr_motion_source.mp4\",\"displayName\":\"flowhmr_motion_source.mp4\",\"sourceId\":null,\"trimStart\":0,\"trimEnd\":null},{\"id\":\"34c63f1f-019d-4b07-a582-d9ac3f11652c\",\"kind\":\"video\",\"name\":\"dancer_field_pose.mp4\",\"displayName\":\"dancer_field_pose.mp4\",\"sourceId\":null,\"trimStart\":0,\"trimEnd\":5.167}],\"audios\":[{\"id\":\"55962b0b-bb08-4025-a7ea-8f102bba7369\",\"kind\":\"audio\",\"name\":\"voice_01.wav\",\"displayName\":\"voice_01.wav\",\"sourceId\":null,\"trimStart\":0,\"trimEnd\":null},{\"id\":\"bb7717f4-401e-4a5b-901f-407d4b380fd6\",\"kind\":\"audio\",\"name\":\"dancer_field_pose.mp4\",\"displayName\":\"dancer_field_pose.mp4\",\"sourceId\":\"34c63f1f-019d-4b07-a582-d9ac3f11652c\",\"trimStart\":0,\"trimEnd\":5.167}]}",
+        ""
+      ],
+      "widgets_values_named": {
+        "media_state": "{\"videos\":[{\"id\":\"3f952877-e87f-4b64-b2e3-04fe1c1507ee\",\"kind\":\"video\",\"name\":\"flowhmr_motion_source.mp4\",\"displayName\":\"flowhmr_motion_source.mp4\",\"sourceId\":null,\"trimStart\":0,\"trimEnd\":null},{\"id\":\"34c63f1f-019d-4b07-a582-d9ac3f11652c\",\"kind\":\"video\",\"name\":\"dancer_field_pose.mp4\",\"displayName\":\"dancer_field_pose.mp4\",\"sourceId\":null,\"trimStart\":0,\"trimEnd\":5.167}],\"audios\":[{\"id\":\"55962b0b-bb08-4025-a7ea-8f102bba7369\",\"kind\":\"audio\",\"name\":\"voice_01.wav\",\"displayName\":\"voice_01.wav\",\"sourceId\":null,\"trimStart\":0,\"trimEnd\":null},{\"id\":\"bb7717f4-401e-4a5b-901f-407d4b380fd6\",\"kind\":\"audio\",\"name\":\"dancer_field_pose.mp4\",\"displayName\":\"dancer_field_pose.mp4\",\"sourceId\":\"34c63f1f-019d-4b07-a582-d9ac3f11652c\",\"trimStart\":0,\"trimEnd\":5.167}]}",
+        "media_panel": ""
+      }
+    },
+    {
+      "id": 29,
+      "type": "SaveVideo",
+      "pos": [
+        37.877830423704296,
+        1135.0559384254386
+      ],
+      "size": [
+        270,
+        106
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.48.2",
+        "Node name for S&R": "SaveVideo"
+      },
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 40
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "video/ComfyUI",
+        "auto",
+        "auto",
+        "auto"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "video/ComfyUI",
+        "format": "auto",
+        "format.codec": "auto",
+        "codec": "auto"
+      }
+    }
+  ],
+  "links": [
+    [
+      32,
+      24,
+      0,
+      25,
+      0,
+      "IMAGE"
+    ],
+    [
+      33,
+      25,
+      0,
+      23,
+      0,
+      "IMAGE"
+    ],
+    [
+      40,
+      28,
+      0,
+      29,
+      0,
+      "VIDEO"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "超分——开关点这里———————>",
+      "bounding": [
+        460,
+        230,
+        350,
+        950
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "插帧——开关点这里———————>",
+      "bounding": [
+        820,
+        230,
+        362.396795099432,
+        1028.5123512961648
+      ],
+      "color": "#b58b2a",
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.8264462809917354,
+      "offset": [
+        1520.955766503938,
+        -135.85830924121092
+      ]
+    },
+    "frontendVersion": "1.61.13"
+  },
+  "extensions": {
+    "seed_widgets": {}
+  },
+  "version": 0.4,
+  "seed_widgets": {}
+}

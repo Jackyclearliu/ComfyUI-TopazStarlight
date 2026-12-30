@@ -1,0 +1,360 @@
+.topaz-media-root {
+  width: 100%;
+  color: #d7e3ec;
+  font: 12px/1.4 Arial, "Microsoft YaHei", sans-serif;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.topaz-media-root button {
+  font: inherit;
+}
+
+.topaz-media-root svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.topaz-media-section {
+  padding: 8px;
+  border: 1px solid #334a5d;
+  border-radius: 9px;
+  background: rgba(13, 24, 34, .88);
+  margin-bottom: 8px;
+}
+
+.topaz-media-section-title {
+  margin-bottom: 6px;
+  color: #aebdca;
+}
+
+.topaz-media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+  gap: 7px;
+}
+
+.topaz-media-card,
+.topaz-media-add {
+  position: relative;
+  aspect-ratio: 1;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.topaz-media-card {
+  border: 1px solid #30485c;
+  background: rgba(26, 41, 56, .9);
+  box-shadow: 0 5px 14px rgba(0, 0, 0, .25);
+  touch-action: none;
+}
+
+.topaz-media-card:focus-visible {
+  outline: 2px solid #18bdd3;
+  outline-offset: 2px;
+}
+
+.topaz-media-preview {
+  width: 100%;
+  height: calc(100% - 26px);
+  display: block;
+  object-fit: contain;
+  background: #0b141c;
+  pointer-events: none;
+}
+
+.topaz-media-audio-icon,
+.topaz-media-preview-fallback {
+  height: calc(100% - 26px);
+  display: grid;
+  place-items: center;
+  font-size: 32px;
+  color: #8ea3b4;
+  background: #14222d;
+}
+
+.topaz-media-add {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px dashed #2c5368;
+  background: #101b26;
+  color: #08b4ed;
+  cursor: pointer;
+}
+
+.topaz-media-add:hover,
+.topaz-media-add:focus-visible {
+  border-color: #0aa4d6;
+  background: #142633;
+}
+
+.topaz-media-name {
+  position: absolute;
+  inset: auto 0 0;
+  height: 26px;
+  padding: 5px 22px 4px 5px;
+  box-sizing: border-box;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #fff;
+  background: rgba(8, 16, 24, .9);
+  border-top: 1px solid rgba(255, 255, 255, .06);
+}
+
+.topaz-media-remove {
+  position: absolute;
+  right: 2px;
+  bottom: 1px;
+  width: 20px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #d3e0ea;
+  cursor: pointer;
+  z-index: 3;
+}
+
+.topaz-media-remove:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, .08);
+}
+
+.topaz-media-play {
+  position: absolute;
+  left: 7px;
+  bottom: 33px;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, .54);
+  color: #fff;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.topaz-media-play:hover {
+  background: rgba(0, 0, 0, .72);
+}
+
+.topaz-media-duration {
+  position: absolute;
+  right: 7px;
+  bottom: 37px;
+  color: #d3e0ea;
+  pointer-events: none;
+}
+
+.topaz-media-trim {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  opacity: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(20, 42, 56, .8);
+  color: #fff;
+  cursor: pointer;
+  transition: opacity .12s ease;
+  z-index: 3;
+}
+
+.topaz-media-card:hover .topaz-media-trim,
+.topaz-media-trim:focus-visible {
+  opacity: 1;
+}
+
+.topaz-media-mute {
+  position: absolute;
+  right: 34px;
+  top: 5px;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  opacity: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(20, 42, 56, .8);
+  color: #d7e3ec;
+  cursor: pointer;
+  transition: opacity .12s ease;
+  z-index: 3;
+}
+
+.topaz-media-card:hover .topaz-media-mute,
+.topaz-media-mute:focus-visible,
+.topaz-media-mute.is-muted {
+  opacity: 1;
+}
+
+.topaz-media-reorder-source {
+  opacity: .65;
+  cursor: grabbing;
+}
+
+.topaz-media-reorder-target {
+  border-color: #18bdd3;
+  box-shadow: inset 0 0 0 2px rgba(24, 189, 211, .48);
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+.topaz-media-trim-dialog::backdrop {
+  background: rgba(0, 0, 0, .64);
+  overscroll-behavior: contain;
+}
+
+.topaz-media-trim-dialog {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  right: auto;
+  bottom: auto;
+  margin: 0;
+  transform: translate(-50%, -50%);
+  width: min(760px, calc(100vw - 30px));
+  max-height: calc(100vh - 30px);
+  overflow: auto;
+  padding: 15px;
+  box-sizing: border-box;
+  border: 1px solid #365161;
+  border-radius: 9px;
+  background: #17222c;
+  color: #d7e3ec;
+  box-shadow: 0 18px 52px rgba(0, 0, 0, .55);
+}
+
+.topaz-media-trim-title {
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+.topaz-media-trim-video {
+  display: block;
+  width: 100%;
+  max-height: 45vh;
+  background: #0d1720;
+}
+
+.topaz-media-timeline {
+  display: block;
+  width: 100%;
+  height: 110px;
+  margin-top: 8px;
+  border: 1px solid #324b5b;
+  border-radius: 6px;
+  background: #0d1720;
+  touch-action: none;
+}
+
+.topaz-media-trim-times {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.topaz-media-trim-time {
+  padding: 7px 9px;
+  border-radius: 5px;
+  background: #1d2b36;
+  color: #9fb0bc;
+}
+
+.topaz-media-trim-time label {
+  display: block;
+  margin-bottom: 3px;
+}
+
+.topaz-media-trim-dialog input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 5px 0;
+  border: 0;
+  background: transparent;
+  color: #e2edf3;
+  font: 13px/1.4 Arial, sans-serif;
+  outline: none;
+}
+
+.topaz-media-trim-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.topaz-media-trim-hint {
+  color: #778b99;
+  font-size: 10px;
+}
+
+.topaz-media-trim-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.topaz-media-trim-actions button,
+.topaz-media-trim-preview {
+  padding: 6px 14px;
+  border: 1px solid #3a5363;
+  border-radius: 4px;
+  background: #1d2b36;
+  color: #dce7ee;
+  cursor: pointer;
+}
+
+.topaz-media-trim-actions button:last-child {
+  border-color: #26717a;
+  background: #17535a;
+}
+
+.topaz-media-trim-actions button:disabled,
+.topaz-media-trim-preview:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
+.topaz-media-wave-wrap {
+  position: relative;
+  width: 100%;
+  height: 190px;
+}
+
+.topaz-media-wave {
+  width: 100%;
+  height: 100%;
+  margin-top: 0;
+  cursor: crosshair;
+}
+
+.topaz-media-wave-loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #7f94a3;
+  background: #0d1720;
+}
